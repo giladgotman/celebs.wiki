@@ -1,12 +1,12 @@
-### Login
+# Login
 
-### Games
+# Games
 
-### Create Game
+# Create Game
 
-### Add Cards
+# Add Cards
 
-### Choose Team
+# Choose Team
 
-### Game On
+# Game On
 
